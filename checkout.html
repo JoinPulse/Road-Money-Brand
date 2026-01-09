@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — Road Money</title>
+  <meta name="description" content="Road Money checkout — demo checkout page." />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/checkout.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Road Money</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="checkout">
+    <section class="checkout-head">
+      <h1>Checkout</h1>
+      <p>Demo checkout (HTML + CSS only). Payment is not processed.</p>
+    </section>
+
+    <div class="checkout-grid">
+
+      <section class="panel">
+        <h2>Customer</h2>
+
+        <form action="#" method="post" class="form">
+
+          <div class="row two">
+            <div class="field">
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" type="text" placeholder="Carlos" required />
+            </div>
+
+            <div class="field">
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" type="text" placeholder="Smith" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@email.com" required />
+            </div>
+          </div>
+
+          <h2 class="section-title">Shipping</h2>
+
+          <div class="row">
+            <div class="field">
+              <label for="address1">Address</label>
+              <input id="address1" name="address1" type="text" placeholder="123 Main St" required />
+            </div>
+          </div>
+
+          <div class="row two">
+            <div class="field">
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" placeholder="Houston" required />
+            </div>
+
+            <div class="field">
+              <label for="state">State</label>
+              <input id="state" name="state" type="text" placeholder="TX" required />
+            </div>
+          </div>
+
+          <div class="row two">
+            <div class="field">
+              <label for="zip">ZIP</label>
+              <input id="zip" name="zip" type="text" placeholder="77001" required />
+            </div>
+
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country" name="country" required>
+                <option value="US" selected>United States</option>
+                <option value="CA">Canada</option>
+                <option value="MX">Mexico</option>
+              </select>
+            </div>
+          </div>
+
+          <h2 class="section-title">Payment</h2>
+
+          <div class="row">
+            <div class="field">
+              <label for="cardName">Name on card</label>
+              <input id="cardName" name="cardName" type="text" placeholder="Carlos Smith" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="cardNumber">Card number</label>
+              <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" required />
+            </div>
+          </div>
+
+          <div class="row three">
+            <div class="field">
+              <label for="exp">Exp</label>
+              <input id="exp" name="exp" type="text" placeholder="MM/YY" required />
+            </div>
+
+            <div class="field">
+              <label for="cvv">CVV</label>
+              <input id="cvv" name="cvv" type="password" inputmode="numeric" placeholder="123" required />
+            </div>
+
+            <div class="field">
+              <label for="postal">Billing ZIP</label>
+              <input id="postal" name="postal" type="text" placeholder="77001" required />
+            </div>
+          </div>
+
+          <div class="row actions">
+            <a class="link" href="cart.html">← Back to Cart</a>
+            <button class="pay-btn" type="submit">Place Order</button>
+          </div>
+
+          <p class="fineprint">
+            This is a demo checkout page (HTML + CSS only). Payment is not processed.
+          </p>
+        </form>
+      </section>
+
+      <aside class="panel summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-item">
+          <div class="summary-left">
+            <div class="thumb" aria-hidden="true"></div>
+            <div>
+              <p class="name">Fire-Resistant Jacket</p>
+              <p class="meta">Size: L • Qty: 1</p>
+            </div>
+          </div>
+          <p class="price">$129.00</p>
+        </div>
+
+        <div class="summary-item">
+          <div class="summary-left">
+            <div class="thumb" aria-hidden="true"></div>
+            <div>
+              <p class="name">Grip-Safe Gloves</p>
+              <p class="meta">Size: M • Qty: 1</p>
+            </div>
+          </div>
+          <p class="price">$29.00</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="totals">
+          <div class="line"><span>Subtotal</span><span>$158.00</span></div>
+          <div class="line"><span>Shipping</span><span>$9.00</span></div>
+          <div class="line"><span>Tax</span><span>$12.64</span></div>
+        </div>
+
+        <div class="grand">
+          <span>Total</span>
+          <span>$179.64</span>
+        </div>
+
+        <p class="badge">Secure Checkout • Road-Ready</p>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Road Money. Built Tough for the Road.</p>
+  </footer>
+
+</body>
+</html>
+

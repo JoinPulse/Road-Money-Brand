@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Road Money</title>
+  <meta name="description" content="Road Money shop — coming soon." />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* small shop-only styling (kept inside HTML to avoid extra file) */
+    .shop {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 34px 0 60px;
+    }
+    .shop-head { padding: 18px 0 22px; }
+    .shop-head h1 { color: var(--accent); font-size: 2rem; margin-bottom: 6px; }
+    .shop-head p { color: var(--muted); }
+
+    .notice {
+      background: var(--card-bg);
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.35);
+      margin-bottom: 18px;
+    }
+
+    .notice strong { color: #fff; }
+    .notice .btn { margin-top: 12px; }
+
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.35);
+    }
+
+    .thumb {
+      width: 100%;
+      height: 160px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(255,107,0,0.35), rgba(0,0,0,0.6));
+      border: 1px solid rgba(255,255,255,0.10);
+      margin-bottom: 12px;
+    }
+
+    .name { color: #fff; font-weight: 800; margin-bottom: 6px; }
+    .meta { color: var(--muted); margin-bottom: 12px; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .price { color: #fff; font-weight: 800; }
+
+    .cta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 980px) {
+      .shop-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Road Money</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="shop">
+    <section class="shop-head">
+      <h1>Shop</h1>
+      <p>First drop is coming soon. For now, preview the lineup.</p>
+    </section>
+
+    <section class="notice">
+      <p><strong>Coming Soon:</strong> This shop is a preview (HTML + CSS only). Items below link to the demo cart.</p>
+      <div class="cta">
+        <a class="btn" href="cart.html">View Cart</a>
+        <a class="btn" href="checkout.html" style="background:#2a2a2a;">Go to Checkout</a>
+      </div>
+    </section>
+
+    <section class="shop-grid" aria-label="Shop items preview">
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <p class="name">Fire-Resistant Jacket</p>
+        <p class="meta">Rugged shell • Heat-ready build</p>
+        <div class="row">
+          <span class="price">$129.00</span>
+          <a class="btn" href="cart.html">Add to Cart</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <p class="name">Grip-Safe Gloves</p>
+        <p class="meta">High grip • Jobsite stitching</p>
+        <div class="row">
+          <span class="price">$29.00</span>
+          <a class="btn" href="cart.html">Add to Cart</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb" aria-hidden="true"></div>
+        <p class="name">Road-Ready Boots</p>
+        <p class="meta">Stable base • Built to last</p>
+        <div class="row">
+          <span class="price">$149.00</span>
+          <a class="btn" href="cart.html">Add to Cart</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Road Money. Built Tough for the Road.</p>
+  </footer>
+
+</body>
+</html>

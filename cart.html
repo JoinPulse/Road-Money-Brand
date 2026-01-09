@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart — Road Money</title>
+  <meta name="description" content="Road Money cart — review your gear and proceed to checkout." />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/cart.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Road Money</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html" aria-current="page">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cart">
+    <section class="cart-head">
+      <h1>Your Cart</h1>
+      <p>Demo cart (HTML + CSS only). Totals do not update yet.</p>
+    </section>
+
+    <div class="cart-grid">
+
+      <section class="panel">
+        <h2>Items</h2>
+
+        <div class="cart-item">
+          <div class="item-left">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="info">
+              <p class="name">Fire-Resistant Jacket</p>
+              <p class="meta">Size: L • Color: Black</p>
+            </div>
+          </div>
+
+          <div class="item-mid">
+            <label class="label" for="qty1">Qty</label>
+            <select id="qty1" name="qty1">
+              <option selected>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+            </select>
+          </div>
+
+          <div class="item-right">
+            <p class="price">$129.00</p>
+            <a class="remove" href="#">Remove</a>
+          </div>
+        </div>
+
+        <div class="cart-item">
+          <div class="item-left">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="info">
+              <p class="name">Grip-Safe Gloves</p>
+              <p class="meta">Size: M • Color: Orange/Black</p>
+            </div>
+          </div>
+
+          <div class="item-mid">
+            <label class="label" for="qty2">Qty</label>
+            <select id="qty2" name="qty2">
+              <option selected>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+            </select>
+          </div>
+
+          <div class="item-right">
+            <p class="price">$29.00</p>
+            <a class="remove" href="#">Remove</a>
+          </div>
+        </div>
+
+        <div class="cart-actions">
+          <a class="link" href="shop.html">← Continue Shopping</a>
+          <a class="btn" href="checkout.html">Go to Checkout</a>
+        </div>
+      </section>
+
+      <aside class="panel summary">
+        <h2>Summary</h2>
+
+        <div class="totals">
+          <div class="line"><span>Subtotal</span><span>$158.00</span></div>
+          <div class="line"><span>Shipping</span><span>$9.00</span></div>
+          <div class="line"><span>Tax</span><span>$12.64</span></div>
+        </div>
+
+        <div class="grand">
+          <span>Total</span>
+          <span>$179.64</span>
+        </div>
+
+        <a class="btn full" href="checkout.html">Checkout</a>
+
+        <p class="badge">Secure Checkout • Road-Ready</p>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Road Money. Built Tough for the Road.</p>
+  </footer>
+
+</body>
+</html>
+
+
+
